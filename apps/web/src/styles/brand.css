@@ -1,0 +1,64 @@
+:root {
+  --sidebar-width: 220px;
+  --sidebar-bg: hsl(0, 0%, 98%);
+  --sidebar-border: hsl(220, 13%, 91%);
+  --sidebar-active-bg: hsl(14.2, 90%, 50.6%, 0.08);
+  --sidebar-active-text: hsl(14.2, 90%, 40%);
+  --health-good: hsl(142, 71%, 45%);
+  --health-warning: hsl(38, 92%, 50%);
+  --health-danger: hsl(0, 84%, 60%);
+  --surface-tint: hsl(30, 40%, 98%);
+  --card-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --card-shadow-hover: 0 4px 12px rgba(0,0,0,0.10);
+  --brand-orange: hsl(14.2, 90%, 50.6%);
+  --brand-purple: hsl(278.9, 35%, 48.1%);
+  --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, monospace;
+}
+
+.sidebar-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: hsl(var(--foreground));
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-nav-link:hover {
+  background: hsl(var(--muted));
+}
+
+.sidebar-nav-link.active {
+  background: var(--sidebar-active-bg);
+  color: var(--sidebar-active-text);
+}
+
+.health-score-ring {
+  stroke-dasharray: 251.2;
+  stroke-dashoffset: 0;
+  transition: stroke-dashoffset 0.6s ease;
+}
+
+.stat-card {
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 0.5rem;
+  padding: 1rem;
+  box-shadow: var(--card-shadow);
+}
+
+.severity-high {
+  border-left: 3px solid var(--health-danger);
+}
+
+.severity-medium {
+  border-left: 3px solid var(--health-warning);
+}
+
+.severity-low {
+  border-left: 3px solid var(--health-good);
+}

@@ -1,0 +1,57 @@
+/**
+ * theme.css — pre-written by the design pipeline (server-controlled).
+ *
+ * Tier: logo-extracted
+ * Mode: light (default)
+ * Primary source: logo
+ * Accent source:  logo
+ * Tier origin:    logo-extracted
+ *
+ * This file overrides EVERY semantic shadcn variable so the brand hue
+ * carries through cards, borders, muted surfaces, focus rings, and
+ * sidebars — not just the primary CTA. Loaded AFTER index.css so the
+ * cascade picks these values.
+ *
+ * Format: shadcn space-separated HSL ("H S% L%"), read via
+ * `hsl(var(--primary))` in Tailwind utilities.
+ */
+
+:root {
+  --background: 14.2 25.2% 99%;
+  --foreground: 14.2 25% 8%;
+  --card: 0 0% 100%;
+  --card-foreground: 14.2 25% 8%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 14.2 25% 8%;
+  --primary: 14.2 90% 50.6%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 278.9 18% 95%;
+  --secondary-foreground: 278.9 30% 22%;
+  --muted: 14.2 22.5% 96%;
+  --muted-foreground: 14.2 12% 42%;
+  --accent: 278.9 15% 92%;
+  --accent-foreground: 278.9 35% 22%;
+  --border: 14.2 22.5% 91%;
+  --input: 14.2 22.5% 91%;
+  --ring: 14.2 90% 50.6%;
+}
+
+.dark {
+  --background: 14.2 18% 9%;
+  --foreground: 14.2 18% 96%;
+  --card: 14.2 19.8% 12%;
+  --card-foreground: 14.2 18% 96%;
+  --popover: 14.2 19.8% 12%;
+  --popover-foreground: 14.2 18% 96%;
+  --primary: 14.2 90% 56.6%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 278.9 15% 16%;
+  --secondary-foreground: 278.9 30% 92%;
+  --muted: 14.2 18% 18%;
+  --muted-foreground: 14.2 16% 65%;
+  --accent: 278.9 12% 18%;
+  --accent-foreground: 278.9 30% 92%;
+  --border: 14.2 19.8% 22%;
+  --input: 14.2 19.8% 22%;
+  --ring: 14.2 90% 56.6%;
+}
